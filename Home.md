@@ -1,0 +1,1 @@
+Dit is de homepage van onze wiki, het is niet gegarandeerd dat alles gedocumenteerd is maar we doen ons best
